@@ -1,0 +1,36 @@
+{
+  "__version__": "1.0.6",
+  "general": {
+    "designResolution": {
+      "width": 480,
+      "height": 850
+    }
+  },
+  "physics": {
+    "collisionGroups": [
+      {
+        "index": 1,
+        "name": "PLAYER"
+      },
+      {
+        "index": 2,
+        "name": "ENEMY"
+      },
+      {
+        "index": 3,
+        "name": "BULLET"
+      },
+      {
+        "index": 4,
+        "name": "AWARD"
+      }
+    ],
+    "collisionMatrix": {
+      "0": 0,
+      "1": 20,
+      "2": 10,
+      "3": 4,
+      "4": 2
+    }
+  }
+}
